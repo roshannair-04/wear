@@ -1,0 +1,162 @@
+-- Insert seed products with WEAR logo
+INSERT INTO products (name, gender, category, sub_category, price, discount, image, description, stock, is_new, is_bestseller) VALUES
+(
+  'Classic Black Half-Sleeve T-Shirt',
+  'Men',
+  'Tops',
+  'Half-Sleeve',
+  799,
+  0,
+  'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800',
+  'Premium cotton half-sleeve t-shirt with WEAR logo on center chest. Perfect for everyday wear.',
+  50,
+  false,
+  true
+),
+(
+  'Dark Blue Jeans',
+  'Men',
+  'Bottoms',
+  'Jeans',
+  1499,
+  0,
+  'https://images.unsplash.com/photo-1542272604-787c3835535d?w=800',
+  'Classic fit dark blue jeans with comfortable stretch fabric.',
+  30,
+  false,
+  false
+),
+(
+  'White Full-Sleeve T-Shirt',
+  'Women',
+  'Tops',
+  'Full-Sleeve',
+  899,
+  0,
+  'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800',
+  'Elegant full-sleeve t-shirt with WEAR logo above pocket. New arrival this season.',
+  40,
+  true,
+  false
+),
+(
+  'Black Track Pants',
+  'Women',
+  'Bottoms',
+  'Tracks',
+  1299,
+  0,
+  'https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=800',
+  'Comfortable track pants perfect for workouts and casual wear.',
+  35,
+  false,
+  false
+),
+(
+  'Navy Blue Sweatshirt',
+  'Boys',
+  'Tops',
+  'Sweatshirt',
+  999,
+  0,
+  'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800',
+  'Cozy sweatshirt with WEAR logo on center chest. Perfect for cold weather.',
+  25,
+  false,
+  false
+),
+(
+  'Pink Shorts',
+  'Girls',
+  'Bottoms',
+  'Shorts',
+  599,
+  0,
+  'https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=800',
+  'Comfortable cotton shorts in vibrant pink color.',
+  45,
+  false,
+  false
+),
+(
+  'Grey Sweatshirt',
+  'Men',
+  'Tops',
+  'Sweatshirt',
+  1199,
+  0,
+  'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800',
+  'Premium grey sweatshirt with WEAR logo above pocket. Bestseller item.',
+  20,
+  false,
+  true
+),
+(
+  'Coral Half-Sleeve T-Shirt',
+  'Women',
+  'Tops',
+  'Half-Sleeve',
+  799,
+  0,
+  'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800',
+  'Trendy coral colored half-sleeve t-shirt with WEAR logo on center chest.',
+  55,
+  true,
+  false
+),
+(
+  'Black Cargo Pants',
+  'Men',
+  'Bottoms',
+  'Cargos',
+  1699,
+  0,
+  'https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800',
+  'Utility cargo pants with multiple pockets and durable fabric.',
+  28,
+  true,
+  false
+),
+(
+  'Olive Full-Sleeve T-Shirt',
+  'Men',
+  'Tops',
+  'Full-Sleeve',
+  849,
+  0,
+  'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800',
+  'Stylish olive green full-sleeve t-shirt with WEAR logo.',
+  38,
+  true,
+  false
+),
+(
+  'Blue Denim Shorts',
+  'Women',
+  'Bottoms',
+  'Shorts',
+  899,
+  0,
+  'https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=800',
+  'Classic blue denim shorts perfect for summer.',
+  42,
+  false,
+  true
+),
+(
+  'White Sweatshirt',
+  'Girls',
+  'Tops',
+  'Sweatshirt',
+  949,
+  0,
+  'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800',
+  'Soft white sweatshirt with WEAR logo for girls.',
+  33,
+  false,
+  false
+);
+
+-- Insert active coupon
+INSERT INTO coupons (code, discount, applicable_to, expiry) VALUES
+('TOPS15', 15, 'Tops', '2099-12-31');
